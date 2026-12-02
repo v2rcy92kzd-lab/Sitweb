@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>STORM – Scrims Fortnite</title>
+<style>
+:root{--bg:#0d0716;--card:#1a1030;--line:#2e1d52;--tx:#f5f0ff;--mut:#a995d0;--a:#7a2cff;--b:#c26bff;--ok:#2ee59d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f0ff;--card:#fff;--line:#e2d4fa;--tx:#1d0f38;--mut:#6b5a8e;color-scheme:light}}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.w{max-width:1000px;margin:0 auto;padding:0 18px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:900;letter-spacing:.08em;font-size:20px}
+.logo span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a.l{margin-left:16px;color:var(--mut);font-size:14px}
+.hero{text-align:center;padding:56px 0 40px}
+.hero h1{font-size:clamp(34px,8vw,64px);line-height:1.05;margin:0 0 14px;font-weight:900}
+.hero h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:520px;margin:0 auto 24px}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 22px;border-radius:10px;background:linear-gradient(90deg,var(--a),var(--b));color:#fff}
+.btn.g{background:transparent;border:1px solid var(--line);color:var(--tx);margin-left:8px}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;min-width:120px}
+.stat b{display:block;font-size:22px}.stat small{color:var(--mut)}
+h2{font-size:26px;margin:48px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:rgba(122,44,255,.2);color:var(--a);margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin:2px 0}
+.prize{font-size:26px;font-weight:900;margin:10px 0}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:8px 0 14px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--b))}
+.card .btn{width:100%}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:420px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-size:13px;text-transform:uppercase}
+tr:last-child td{border:0}
+ol.r{padding-left:20px;color:var(--mut)}ol.r li{margin:8px 0}ol.r b{color:var(--tx)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}details p{color:var(--mut);margin:8px 0 0}
+.lt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.lt button{border:1px solid var(--line);background:var(--card);color:var(--tx);font:inherit;padding:8px 16px;border-radius:99px;cursor:pointer}.lt button.on{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#fff}
+.pod{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;align-items:end}.pd{background:var(--card);border:1px solid var(--line);border-radius:14px;text-align:center;padding:14px 8px}.pd .mj{font-size:28px}.pd b{display:block}.pd small{color:var(--mut)}.p1{order:2;padding-top:28px;border-color:var(--a)}.p2{order:1}.p3{order:3}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:40px 0 30px}
+.m{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;padding:18px;z-index:20}
+.m.o{display:flex}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;width:100%;max-width:400px}
+.box h3{margin:0 0 4px}.box label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+.box input,.box select{width:100%;padding:11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:inherit}
+.row{display:flex;gap:8px;margin-top:18px}.row .btn{flex:1;margin:0}
+.msg{margin-top:12px;font-size:14px;color:var(--ok)}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><div class="logo"><span>STORM</span></div><div><a class="l" href="#tournois">Scrims</a><a class="l" href="#classement">Leaderboard</a><a class="l" href="#regles">Règles</a></div></nav>
+
+<section class="hero">
+<h1><span>STORM</span></h1>
+<p>Des scrims Fortnite ouverts à tous : solo, duo et trio. Inscris-toi, joue, grimpe au classement.</p>
+<a class="btn" href="#tournois">Voir les scrims</a><a class="btn g" href="#regles">Comment ça marche</a>
+<div class="stats"><div class="stat"><b id="sj">0</b><small>joueurs inscrits</small></div><div class="stat"><b>3</b><small>modes de jeu</small></div></div>
+</section>
+
+<h2 id="tournois">Scrims à venir</h2>
+<div class="grid" id="tg"></div>
+
+<h2 id="classement">Leaderboard</h2><div class="lt" id="lt"><button data-k="all" class="on">Saison</button><button data-k="solo">Solo</button><button data-k="duo">Duo</button><button data-k="trio">Trio</button></div><div class="pod" id="pod"></div>
+<div class="tw"><table><thead><tr><th>#</th><th>Joueur</th><th>Victoires</th><th>Points</th></tr></thead><tbody id="lb"></tbody></table></div>
+
+<h2 id="regles">Comment ça marche</h2>
+<ol class="r">
+<li><b>Inscris-toi</b> avec ton pseudo Epic et ton Discord.</li>
+<li><b>Rejoins le Discord</b> : le code de l’île et la room sont envoyés 30 min avant.</li>
+<li><b>Joue</b> les parties : points au placement et aux éliminations.</li>
+<li><b>Gagne</b> : les résultats sont publiés ici, le classement est mis à jour.</li>
+</ol>
+
+<h2>FAQ</h2>
+<details><summary>Comment je m’inscris ?</summary><p>Clique sur S’inscrire sur le scrim de ton choix, renseigne ton pseudo Epic et ton Discord, et c’est tout.</p></details>
+<details><summary>Quelles règles de fair-play ?</summary><p>Pas de triche, pas de collusion, pas de stream sniping. Toute infraction entraîne une disqualification.</p></details>
+<details><summary>Quel âge minimum ?</summary><p>Tu dois respecter l’âge minimum requis par Epic Games pour jouer à Fortnite.</p></details>
+</div>
+<footer>© 2026 STORM · Non affilié à Epic Games. Fortnite est une marque d’Epic Games.</footer>
+
+<div class="m" id="md"><div class="box">
+<h3 id="mt">Inscription</h3><div class="meta" id="ms"></div>
+<label>Pseudo Epic Games</label><input id="f1" placeholder="Ton pseudo">
+<label>Discord</label><input id="f2" placeholder="pseudo#0000 ou @pseudo">
+<label>Plateforme</label><select id="f3"><option>PC</option><option>PlayStation</option><option>Xbox</option><option>Switch</option><option>Mobile</option></select>
+<div class="msg" id="mg"></div>
+<div class="row"><button class="btn g" style="margin:0" id="cx">Annuler</button><button class="btn" id="ok">Valider</button></div>
+</div></div>
+
+<script>
+var T=[
+{id:"solo",n:"Scrim Solo",m:"Solo",c:100,r:62},
+{id:"duo",n:"Scrim Duo",m:"Duo",c:100,r:41},
+{id:"trio",n:"Scrim Trio",m:"Trio",c:100,r:35}];
+var LB={all:[["Kryo",7,1840],["Vexa",5,1620],["Nahel",4,1505],["Sloth",3,1390],["Mira",2,1275],["Zeek",2,1190],["Lyra",1,1105],["Onyx",1,980]],
+solo:[["Vexa",3,720],["Kryo",2,690],["Mira",1,610],["Zeek",1,540],["Onyx",0,430]],
+duo:[["Kryo",3,640],["Nahel",2,590],["Sloth",2,520],["Lyra",1,470],["Vexa",0,380]],
+trio:[["Sloth",3,660],["Kryo",2,600],["Nahel",2,550],["Lyra",1,420],["Zeek",0,350]]};
+var lk="all";
+function drawLB(){var d=LB[lk],h="",p="",medals=["🥇","🥈","🥉"];
+d.slice(0,3).forEach(function(r,i){p+='<div class="pd p'+(i+1)+'"><div class="mj">'+medals[i]+'</div><b>'+r[0]+'</b><small>'+r[2]+' pts</small></div>'});
+d.forEach(function(r,i){h+="<tr><td>"+(i+1)+"</td><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td></tr>"});
+document.getElementById("pod").innerHTML=p;document.getElementById("lb").innerHTML=h;
+Array.prototype.forEach.call(document.querySelectorAll("#lt button"),function(b){b.classList.toggle("on",b.dataset.k===lk)})}
+document.getElementById("lt").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;lk=b.dataset.k;drawLB()});
+var S={};
+function load(){try{S=JSON.parse(localStorage.getItem("zf")||"{}")}catch(e){S={}}}
+function save(){try{localStorage.setItem("zf",JSON.stringify(S))}catch(e){}}
+function cnt(t){return t.r+((S[t.id]||[]).length)}
+function render(){
+var g="",tot=0;
+T.forEach(function(t){var n=cnt(t),done=(S[t.id]||[]).length>0;tot+=n;
+g+='<div class="card"><span class="tag">'+t.m+'</span><h3>'+t.n+'</h3><div class="meta">'+n+' / '+t.c+' places</div><div class="bar"><i style="width:'+Math.min(100,n/t.c*100)+'%"></i></div><button class="btn" data-id="'+t.id+'"'+(n>=t.c?' disabled':'')+'>'+(done?'Inscrit ✓':n>=t.c?'Complet':'S’inscrire')+'</button></div>'});
+document.getElementById("tg").innerHTML=g;
+document.getElementById("sj").textContent=tot;
+drawLB();
+}
+var cur=null,md=document.getElementById("md");
+document.getElementById("tg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.disabled)return;
+cur=T.filter(function(t){return t.id===b.dataset.id})[0];
+document.getElementById("mt").textContent=cur.n;document.getElementById("ms").textContent=cur.m;
+document.getElementById("mg").textContent="";md.classList.add("o")});
+document.getElementById("cx").onclick=function(){md.classList.remove("o")};
+document.getElementById("ok").onclick=function(){
+var a=document.getElementById("f1").value.trim(),d=document.getElementById("f2").value.trim(),p=document.getElementById("f3").value,m=document.getElementById("mg");
+if(!a||!d){m.style.color="#ff6b81";m.textContent="Remplis ton pseudo et ton Discord.";return}
+S[cur.id]=S[cur.id]||[];S[cur.id].push({a:a,d:d,p:p});save();
+m.style.color="";m.textContent="Inscription validée ! Rejoins le Discord pour la suite.";render();
+setTimeout(function(){md.classList.remove("o")},1400)};
+md.addEventListener("click",function(e){if(e.target===md)md.classList.remove("o")});
+load();render();
+</script>
+</body>
+</html>
